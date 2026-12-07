@@ -42,3 +42,16 @@ nav{flex-wrap:wrap}
   .dropmenu a{color:#33465a;padding:10px 12px}
   .dropmenu a:hover,.dropmenu a:focus{background:#eaf3fc;color:#087bdb}
 }
+
+/* Achievements and certificates gallery */
+.section-intro{max-width:760px;color:var(--muted);margin:0 0 24px}
+.certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:24px}
+.certificate-card{padding:0;overflow:hidden;display:flex;flex-direction:column;background:#fff;border:1px solid #e2e8f0;border-radius:14px}
+.certificate-image-link{display:block;background:#f4f7fa;padding:12px;border-bottom:1px solid #e7edf3}
+.certificate-image-link img{display:block;width:100%;height:auto;max-height:330px;object-fit:contain;border-radius:6px}
+.certificate-info{padding:20px}
+.certificate-info h3{margin:5px 0 10px}
+.certificate-info p{margin:8px 0}
+.certificate-type{font-size:10px;letter-spacing:.13em;font-weight:800;color:#087bdb}
+.certificate-meta{font-size:12px;color:#64748b;border-top:1px solid #e7edf3;padding-top:12px}
+@media(max-width:720px){.certificate-grid{grid-template-columns:1fr}.certificate-image-link img{max-height:none}}
